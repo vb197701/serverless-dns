@@ -28,8 +28,9 @@ globs = ["**/*.js"]
 LOG_LEVEL = "debug"
 WORKER_ENV = "development"
 CLOUD_PLATFORM = "cloudflare"
-CF_DNS_RESOLVER_URL = "https://sg-sin.doh.sb/dns-query"
-CF_DNS_RESOLVER_URL_2 = "https://sg-sin.doh.sb/dns-query"
+CF_DNS_RESOLVER_URL = "https://doh.sb/dns-query"
+CF_DNS_RESOLVER_URL_2 = "https://dns.nextdns.io/e286c7"
+CF_DNS_RESOLVER_URL_3 = "https://srv03.dns64.de/e17c8b"
 
 ##################
 #------PROD------#
